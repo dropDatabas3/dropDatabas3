@@ -1,46 +1,21 @@
 # Hi, I'm Juan
 
-Backend-focused full-stack engineer from Córdoba, Argentina. I work mostly in **Go** and **TypeScript**, and I enjoy systems that have to keep working when something fails.
+I started out wiring sensors. In 2020, while studying systems engineering in Córdoba, Argentina, I built the controllers for a greenhouse: the firmware in C++, the circuits, and the MQTT telemetry that fed a dashboard. It taught me early that software gets interesting when it touches the physical world, because the physical world does not care about your happy path.
 
-## What I've been building
+That idea has followed me ever since.
 
-**Factory traceability system** · lead and sole developer · private client work
+My first product team was a corporate travel startup, where I learned to ship inside a large codebase with many hands in it: payments, travel policies, and a cache in front of an airline loyalty API. On my own time I built [HelloJohn](https://github.com/HelloJohn-OSS/hellojohn), an open-source identity platform in Go with OAuth 2.0/OIDC, WebAuthn, multi-tenancy and a Raft-replicated control plane. It is still the project I open when I want to remember how much there is under a login button.
 
-A plant-wide system that tracks every unit through production. One Go binary runs in the cloud and on an edge node inside the plant; operator screens fail over automatically in about 6 seconds, backed by idempotent commands and outbox/inbox sync.
+Then came AI. I built the admin side of an English tutor that launched with 1,376 students, and the real-time voice channel of a second assistant. One of my best days there was spent chasing a response time of 14 to 16 seconds down to about 4.6, one measured stage at a time.
 
-`Go` `PostgreSQL` `React` `TypeScript` `PWA`
+Today I lead a small team and write the software that tracks every unit through a factory floor. The plant has one rule: production cannot stop when the internet does. So the same Go binary runs in the cloud and on an edge node inside the building, and the operator screens switch between them in about six seconds without anyone noticing. It is the hardest thing I have built, and the one I am proudest of.
 
-**[HelloJohn](https://github.com/HelloJohn-OSS/hellojohn)** · open source (AGPL-3.0)
+I work with AI coding agents every day, the way a lead works with a team. I write the plan, they write most of the code, and nothing merges without independent audits and mutation checks. That is why my contribution graph is busier than my public repositories: most of that work lives in private ones.
 
-A self-hosted, multi-tenant identity platform: OAuth 2.0/OIDC, WebAuthn, RBAC, MFA, an optional isolated database per tenant and a Raft-replicated control plane. It ships with a Next.js admin panel, a CLI, an [npx installer](https://github.com/HelloJohn-OSS/hellojohn-npm-installer) and [SDKs](https://github.com/HelloJohn-OSS/SDKs) for Go, Node.js, React, Vue and Python.
+If you are building something where correctness matters and failure has to be designed for from day one, I would like to hear about it.
 
-`Go` `PostgreSQL` `MySQL` `Raft` `Next.js`
+**hello.jpalacio@gmail.com** · Córdoba, Argentina (UTC-3) · open to remote roles
 
-**Management platform for building-supply retailers** · own project · private
-
-Twelve NestJS/PostgreSQL microservices behind a gateway that handles idempotency and sagas, plus an AI assistant that operates the business through tool calls.
-
-`NestJS` `TypeORM` `PostgreSQL` `Anthropic API` `Next.js`
-
-**AI English tutor and voice assistant** · contract work · private
-
-The admin panel and import pipeline of a tutor launched with 1,376 students, and a real-time voice channel over the OpenAI Realtime API with RAG on pgvector.
-
-`NestJS` `Prisma` `React` `OpenAI Realtime API`
-
-## How I work
-
-I build with AI coding agents every day, under a pipeline with frozen plans, cross-model audits and mutation checks before anything merges. Most of my work lives in private repositories, which is why the contribution graph is busier than the public repo list.
-
-## Stack
-
-- **Languages:** Go, TypeScript, SQL, C++
-- **Backend:** Node.js, NestJS, microservices, RabbitMQ, OAuth2/OIDC
-- **Frontend:** React, Next.js, PWA
-- **Data and infra:** PostgreSQL, Redis, MongoDB, Docker, AWS
-
-## Contact
-
-Open to remote backend and full-stack roles (UTC-3).
-
-hello.jpalacio@gmail.com
+<p>
+  <img src="https://skillicons.dev/icons?i=go,ts,nodejs,nestjs,react,nextjs,postgres,redis,mongodb,rabbitmq,docker,aws,cpp&perline=13" alt="Go, TypeScript, Node.js, NestJS, React, Next.js, PostgreSQL, Redis, MongoDB, RabbitMQ, Docker, AWS, C++" />
+</p>
