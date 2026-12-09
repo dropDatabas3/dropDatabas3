@@ -8,7 +8,7 @@ My first product team was a corporate travel startup, where I learned to ship in
 
 Then came AI. I built the admin side of an English tutor that launched with more than 1,000 students, and the real-time voice channel of a second assistant. Along the way I tracked down a latency problem one measured stage at a time and cut response time by more than 66%.
 
-Today I lead a small team and write the software that tracks every unit through a factory floor. The plant has one rule: production cannot stop when the internet does. So the same Go binary runs in the cloud and on an edge node inside the building, and the operator screens switch between them without anyone noticing. It is the hardest thing I have built, and the one I am proudest of.
+Today I lead a small team and write the software that tracks every unit through a factory floor. The plant has one rule: production cannot stop when the internet does. So the same Go binary runs in the cloud and on an edge node inside the building, and the operator screens switch between them without anyone noticing.
 
 I work with AI coding agents every day, the way a lead works with a team. I write the plan, they write most of the code, and nothing merges without independent audits and mutation checks. That is why my contribution graph is busier than my public repositories: most of that work lives in private ones.
 
