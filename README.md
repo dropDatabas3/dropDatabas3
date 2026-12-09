@@ -6,7 +6,7 @@ That idea has followed me ever since.
 
 My first product team was a corporate travel startup, where I learned to ship inside a large codebase with many hands in it: payments, travel policies, and a cache in front of an airline loyalty API. On my own time I built [HelloJohn](https://github.com/HelloJohn-OSS/hellojohn), an open-source identity platform in Go with OAuth 2.0/OIDC, WebAuthn, multi-tenancy and a Raft-replicated control plane. It is still the project I open when I want to remember how much there is under a login button.
 
-Then came AI. I built the admin side of an English tutor that launched with 1,376 students, and the real-time voice channel of a second assistant. One of my best days there was spent chasing a response time of 14 to 16 seconds down to about 4.6, one measured stage at a time.
+Then came AI. I built the admin side of an English tutor that launched with 1,376 students, and the real-time voice channel of a second assistant. Along the way I tracked down a latency problem one measured stage at a time and cut response time by more than 66%.
 
 Today I lead a small team and write the software that tracks every unit through a factory floor. The plant has one rule: production cannot stop when the internet does. So the same Go binary runs in the cloud and on an edge node inside the building, and the operator screens switch between them in about six seconds without anyone noticing. It is the hardest thing I have built, and the one I am proudest of.
 
